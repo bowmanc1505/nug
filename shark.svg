@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 430">
+<defs><clipPath id="shirtclip"><path d="M62 278 C60 250 96 236 170 234 C250 232 296 252 298 284 L302 430 L58 430 Z"/></clipPath></defs>
+<!-- straw hat behind goggles -->
+<path d="M148 66 C150 30 232 22 252 52 C266 70 262 92 250 100 L160 96 C148 90 146 78 148 66 Z" fill="#d9a86c" stroke="#1a1a2e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M158 62 C176 46 226 42 244 58" fill="none" stroke="#a97b46" stroke-width="4"/>
+<path d="M154 78 C178 64 230 60 250 76" fill="none" stroke="#a97b46" stroke-width="4"/>
+<!-- head -->
+<path d="M22 208 C34 138 96 64 178 58 C252 54 292 108 294 178 C296 240 268 286 216 296 L96 288 C52 274 16 244 22 208 Z" fill="#2a9d8f" stroke="#1a1a2e" stroke-width="6" stroke-linejoin="round"/>
+<path d="M26 216 C60 236 120 250 190 246 L200 292 L96 288 C54 274 18 246 26 216 Z" fill="#e9f5ec" stroke="#1a1a2e" stroke-width="6" stroke-linejoin="round"/>
+<path d="M60 110 C110 70 200 58 250 84" fill="none" stroke="#1d7a70" stroke-width="12" stroke-linecap="round"/>
+<!-- white oval marking -->
+<ellipse cx="238" cy="196" rx="20" ry="27" fill="none" stroke="#e9f5ec" stroke-width="7" transform="rotate(-12 238 196)"/>
+<!-- goggles -->
+<g transform="rotate(-10 168 92)">
+<rect x="88" y="66" width="164" height="52" rx="18" fill="#191921" stroke="#1a1a2e" stroke-width="6"/>
+<rect x="100" y="76" width="140" height="32" rx="12" fill="#6d4d8c"/>
+<path d="M110 86 L200 80" stroke="#cfa9e8" stroke-width="7" stroke-linecap="round"/>
+<rect x="66" y="80" width="24" height="22" rx="6" fill="#191921"/>
+<rect x="250" y="76" width="24" height="22" rx="6" fill="#191921"/>
+</g>
+<!-- eye -->
+<ellipse cx="196" cy="158" rx="21" ry="25" fill="#fff" stroke="#1a1a2e" stroke-width="5"/>
+<circle cx="190" cy="162" r="10" fill="#1a1a2e"/>
+<circle cx="186" cy="157" r="3.5" fill="#fff"/>
+<!-- mouth -->
+<path d="M40 210 C64 196 118 192 150 202 C158 224 150 252 128 262 C96 268 56 254 44 236 C38 226 36 216 40 210 Z" fill="#5c1f2e" stroke="#1a1a2e" stroke-width="6" stroke-linejoin="round"/>
+<path d="M44 212 L58 226 L74 208 L92 224 L110 204 L128 220 L146 204 L148 214 C120 208 70 210 44 212 Z" fill="#fff"/>
+<path d="M58 252 L74 238 L92 254 L110 240 L124 254 C102 262 74 260 58 252 Z" fill="#fff"/>
+<!-- shirt -->
+<path d="M62 278 C60 250 96 236 170 234 C250 232 296 252 298 284 L302 430 L58 430 Z" fill="#e23b3b" stroke="#1a1a2e" stroke-width="6" stroke-linejoin="round"/>
+<g clip-path="url(#shirtclip)" stroke="none">
+<g fill="#fff"><circle cx="100" cy="290" r="8"/><circle cx="116" cy="282" r="8"/><circle cx="122" cy="298" r="8"/><circle cx="106" cy="306" r="8"/><circle cx="92" cy="300" r="8"/></g><circle cx="107" cy="295" r="6" fill="#f4c542"/>
+<g fill="#fff"><circle cx="212" cy="270" r="8"/><circle cx="228" cy="262" r="8"/><circle cx="234" cy="278" r="8"/><circle cx="218" cy="286" r="8"/><circle cx="204" cy="280" r="8"/></g><circle cx="219" cy="275" r="6" fill="#f4c542"/>
+<g fill="#fff"><circle cx="160" cy="360" r="8"/><circle cx="176" cy="352" r="8"/><circle cx="182" cy="368" r="8"/><circle cx="166" cy="376" r="8"/><circle cx="152" cy="370" r="8"/></g><circle cx="167" cy="365" r="6" fill="#f4c542"/>
+<g fill="#fff"><circle cx="256" cy="352" r="8"/><circle cx="272" cy="344" r="8"/><circle cx="278" cy="360" r="8"/><circle cx="262" cy="368" r="8"/><circle cx="248" cy="362" r="8"/></g><circle cx="263" cy="357" r="6" fill="#f4c542"/>
+<g fill="#fff"><circle cx="86" cy="392" r="8"/><circle cx="102" cy="384" r="8"/><circle cx="108" cy="400" r="8"/><circle cx="92" cy="408" r="8"/><circle cx="78" cy="402" r="8"/></g><circle cx="93" cy="397" r="6" fill="#f4c542"/>
+</g>
+<!-- pectoral fin through shirt -->
+<path d="M292 320 C318 308 334 322 330 344 C314 352 296 346 288 336 Z" fill="#2a9d8f" stroke="#1a1a2e" stroke-width="6" stroke-linejoin="round"/>
+<!-- snorkel -->
+<path d="M262 152 C296 190 300 250 268 292 C240 326 190 336 158 322" fill="none" stroke="#1a1a2e" stroke-width="22" stroke-linecap="round"/>
+<path d="M262 152 C296 190 300 250 268 292 C240 326 190 336 158 322" fill="none" stroke="#6b4a34" stroke-width="14" stroke-linecap="round"/>
+<path d="M262 152 C296 190 300 250 268 292 C240 326 190 336 158 322" fill="none" stroke="#8d6547" stroke-width="14" stroke-linecap="round" stroke-dasharray="4 10"/>
+<!-- ladybug -->
+<circle cx="150" cy="300" r="14" fill="#d1202a" stroke="#1a1a2e" stroke-width="4"/>
+<circle cx="141" cy="291" r="6" fill="#1a1a2e"/>
+<line x1="150" y1="288" x2="150" y2="312" stroke="#1a1a2e" stroke-width="2.5"/>
+<circle cx="146" cy="304" r="2.6" fill="#1a1a2e"/><circle cx="156" cy="297" r="2.6" fill="#1a1a2e"/><circle cx="155" cy="307" r="2.6" fill="#1a1a2e"/>
+</svg>

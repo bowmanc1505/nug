@@ -1,0 +1,209 @@
+/* ============================================================
+   SHE NUG ON MY BEERS — the bar wall
+   Dark wood, staples, typewriter, spilled beer. Do not clean.
+   ============================================================ */
+
+* { box-sizing: border-box; margin: 0; }
+
+body { background: #0c0a08; color: #1c1c1e; }
+
+.impact { font-family: Impact, "Arial Black", sans-serif; }
+.type   { font-family: "Special Elite", "Courier New", monospace; }
+.marker { font-family: "Permanent Marker", "Segoe Print", "Comic Sans MS", cursive; }
+
+.wall {
+  position: relative; overflow: hidden; min-height: 100svh;
+  background:
+    radial-gradient(130% 90% at 50% 8%, rgba(255,190,90,.09), rgba(0,0,0,.52) 72%),
+    repeating-linear-gradient(90deg, #2a1a0d 0 6px, #241408 6px 88px, #1a0e05 88px 92px);
+  padding: 104px 0 150px;
+}
+.wall::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 92px;
+  background: linear-gradient(#0000, rgba(0,0,0,.4)),
+    repeating-linear-gradient(90deg, #17402a 0 60px, #123420 60px 64px);
+  border-top: 9px solid #3a2412;
+}
+.lights { position: absolute; top: 0; left: 0; width: 100%; height: 84px; pointer-events: none; z-index: 8; }
+
+.col  { width: min(92vw, 520px); margin: 0 auto; position: relative; z-index: 4; }
+.colw { width: min(94vw, 640px); margin: 0 auto; position: relative; z-index: 4; }
+
+/* ---- paper on the wall ---- */
+.paper {
+  position: relative; background: #efece3; padding: 22px 18px;
+  box-shadow: 4px 6px 16px rgba(0,0,0,.6); margin-bottom: 40px;
+}
+.paper.r-l { transform: rotate(-1deg); }
+.paper.r-r { transform: rotate(1deg); }
+.staple { position: absolute; width: 28px; height: 8px; border: 3px solid #777; border-bottom: none; }
+.pin {
+  position: absolute; width: 16px; height: 16px; border-radius: 50%;
+  background: #c1272d; border: 2px solid #7c1a1e;
+  box-shadow: 2px 3px 3px rgba(0,0,0,.5); z-index: 7;
+}
+.tape {
+  position: absolute; width: 74px; height: 24px; background: rgba(232,223,168,.85);
+  box-shadow: 0 1px 2px rgba(0,0,0,.35); z-index: 7;
+}
+
+/* ---- the flyer (home) / header card (inner pages) ---- */
+.flyer h1 { font-size: clamp(40px, 11vw, 62px); line-height: .9; color: #141414; letter-spacing: 1px; }
+.flyer .bar {
+  background: #141414; color: #efece3; font-size: 12.5px; letter-spacing: 3px;
+  text-align: center; padding: 5px; margin: 12px -18px 10px; transform: rotate(1deg);
+}
+.meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.meta .type { font-size: 12.5px; color: #222; }
+.stamp {
+  display: inline-block; border: 3px solid #a32d2d; color: #a32d2d;
+  padding: 2px 10px; transform: rotate(-7deg); font-size: 19px;
+}
+.headcard { text-align: center; padding: 14px 16px 12px; }
+.headcard h1 { font-size: clamp(22px, 6vw, 30px); color: #141414; letter-spacing: 1px; }
+.headcard .sub { font-size: 12px; color: #333; margin-top: 3px; }
+
+/* ---- nav strips ---- */
+.strips { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin: 0 0 44px; }
+.strips a {
+  position: relative; background: #efece3; color: #1c1c1e; text-decoration: none;
+  font-family: "Special Elite", "Courier New", monospace; font-size: 13.5px;
+  padding: 9px 16px; box-shadow: 2px 3px 6px rgba(0,0,0,.5); transform: rotate(-2deg);
+}
+.strips a:nth-child(2n) { transform: rotate(2deg); }
+.strips a i {
+  position: absolute; top: -9px; left: 50%; width: 40px; height: 15px;
+  margin-left: -20px; background: rgba(232,223,168,.85);
+}
+.strips a.here { transform: rotate(0); background: #e2ddcc; box-shadow: 1px 2px 4px rgba(0,0,0,.6); }
+.strips a.here i { display: none; }
+.strips a.here::after {
+  content: ""; position: absolute; top: -7px; left: 50%; margin-left: -8px;
+  width: 14px; height: 14px; border-radius: 50%;
+  background: #c1272d; border: 2px solid #7c1a1e;
+}
+.strips a:hover { background: #fffbe8; }
+
+/* ---- photos ---- */
+.pola { background: #fff; padding: 7px 7px 24px; box-shadow: 3px 4px 9px rgba(0,0,0,.55); position: relative; }
+.pola img { display: block; width: 100%; }
+.pola figcaption {
+  font-family: "Permanent Marker", "Segoe Print", cursive; font-size: 13px;
+  color: #222; text-align: center; padding-top: 5px; min-height: 1em;
+}
+.wallrow { display: flex; gap: 18px; justify-content: center; align-items: flex-start; margin: 0 0 44px; }
+.grid {
+  display: grid; gap: 26px 20px;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  margin-bottom: 44px;
+}
+.grid .pola:nth-child(3n)   { transform: rotate(-1.6deg); }
+.grid .pola:nth-child(3n+1) { transform: rotate(1.2deg); }
+.grid .pola:nth-child(3n+2) { transform: rotate(-0.6deg); }
+.grid .pola a { color: inherit; text-decoration: none; }
+
+/* ---- typed documents (rules, records) ---- */
+.doc { font-family: "Special Elite", "Courier New", monospace; }
+.doc h2 {
+  font-size: 20px; letter-spacing: 2px; color: #141414;
+  border-bottom: 3px double #141414; padding-bottom: 6px; margin-bottom: 12px;
+}
+.doc p { font-size: 15px; line-height: 1.8; margin: 10px 0; }
+.doc ol { font-size: 15px; line-height: 1.9; padding-left: 24px; }
+.doc ol li { margin-bottom: 10px; }
+.doc .small { font-size: 12.5px; color: #555; }
+table.rec { width: 100%; border-collapse: collapse; font-family: "Special Elite","Courier New",monospace; font-size: 13.5px; }
+table.rec th {
+  background: #141414; color: #efece3; text-align: left; padding: 6px 8px;
+  letter-spacing: 1px; font-weight: normal;
+}
+table.rec td { padding: 7px 8px; border-bottom: 1.5px dashed #b9b3a0; vertical-align: top; }
+.editme { color: #a32d2d; font-weight: bold; }
+.scroll { overflow-x: auto; }
+
+/* ---- the fallen ---- */
+.mural { max-width: 300px; margin: 0 auto 14px; }
+.mural img { width: 100%; display: block; border: 8px ridge #6b4a2a; background: #efece3; }
+.mural figcaption {
+  font-family: "Permanent Marker", cursive; font-size: 13px; color: #e8dcc0;
+  text-align: center; padding-top: 8px; text-shadow: 1px 1px 0 #000;
+}
+.tombrow { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+.tomb { text-align: center; width: 120px; font-family: "Special Elite", monospace; font-size: 12.5px; }
+.tomb img { width: 78px; }
+
+/* ---- the tv (tapes) ---- */
+.tv {
+  background: linear-gradient(135deg, #4a2e18, #5c3a1e 40%, #3a2410);
+  padding: 14px 14px 10px; border-radius: 8px; max-width: 560px;
+  margin: 0 auto 14px; box-shadow: 5px 8px 18px rgba(0,0,0,.65);
+}
+.tv .screen { position: relative; background: #000; border: 6px inset #222; aspect-ratio: 4/3; overflow: hidden; }
+.tv .screen iframe, .tv .screen svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.tv .chin { display: flex; justify-content: space-between; align-items: center; padding-top: 8px; }
+.tv .knob { width: 16px; height: 16px; border-radius: 50%; background: #241408; border: 2px outset #7a4a24; }
+.tv .brand { color: #d9a86c; font-family: "Special Elite", monospace; font-size: 12px; letter-spacing: 2px; }
+.offair {
+  position: absolute; inset: auto 0 12%; text-align: center; color: #fff;
+  font-family: "Special Elite","Courier New",monospace; font-weight: bold;
+  font-size: clamp(17px, 4vw, 24px); text-shadow: 2px 2px 0 #000;
+}
+.blink { animation: blink 1.1s steps(2, start) infinite; }
+@keyframes blink { to { visibility: hidden; } }
+
+.vidframe { background: #fff; padding: 8px 8px 26px; box-shadow: 3px 5px 10px rgba(0,0,0,.6); position: relative; }
+.vidframe video { display: block; width: 100%; background: #000; }
+.vidframe figcaption {
+  font-family: "Permanent Marker", cursive; font-size: 13.5px; color: #222;
+  text-align: center; padding-top: 6px;
+}
+.counterline {
+  text-align: center; font-family: "Special Elite", monospace; font-size: 13px; color: #b9a888;
+  margin: 6px 0 40px; text-shadow: 1px 1px 0 #000;
+}
+.counterline b { background: #000; color: #52e08a; padding: 2px 7px; letter-spacing: 3px; }
+
+/* ---- sign the wall (guestbook) ---- */
+.scrawls { margin: 0 0 22px; }
+.scrawl {
+  font-family: "Permanent Marker", "Segoe Print", cursive; color: #e8dcc0;
+  font-size: 16px; text-shadow: 1px 1px 0 #000; margin: 0 0 14px; line-height: 1.5;
+}
+.scrawl .who { color: #ffd27a; }
+.scrawl .when { font-family: "Special Elite", monospace; font-size: 11px; color: #8f7f60; }
+.scrawls .empty { font-family: "Special Elite", monospace; color: #8f7f60; font-size: 13.5px; }
+input[type=text], input[type=password], textarea {
+  font-family: "Special Elite", "Courier New", monospace; font-size: 15px;
+  border: none; border-bottom: 2px solid #8a877d; background: #fffdf4;
+  padding: 8px 6px; width: 100%; outline: none;
+}
+input:focus, textarea:focus { border-bottom-color: #a32d2d; }
+button {
+  font-family: "Special Elite", "Courier New", monospace; font-size: 14px;
+  background: #efece3; color: #1c1c1e; border: none; padding: 10px 18px;
+  box-shadow: 2px 3px 6px rgba(0,0,0,.5); cursor: pointer; transform: rotate(-1deg);
+}
+button:hover { background: #fffbe8; }
+button:active { transform: rotate(-1deg) translateY(1px); box-shadow: 1px 2px 3px rgba(0,0,0,.5); }
+
+/* ---- home floor vignette + chugger ---- */
+.chugcorner { position: absolute; right: -4vw; bottom: 60px; width: min(48vw, 260px); z-index: 6; }
+.chugcorner img { width: 100%; transform: rotate(6deg); filter: drop-shadow(4px 7px 8px rgba(0,0,0,.6)); }
+.floor { position: absolute; left: 0; right: 0; bottom: 0; height: 120px; z-index: 9; pointer-events: none; }
+.splat { position: absolute; left: 6vw; bottom: 8px; width: min(52vw, 300px); }
+.fnug { position: absolute; filter: drop-shadow(4px 6px 4px rgba(0,0,0,.55)); }
+
+.footline {
+  text-align: center; font-family: "Special Elite", monospace; font-size: 12px;
+  color: #8f7f60; text-shadow: 1px 1px 0 #000; margin-top: 8px;
+}
+
+/* ---- the gate ---- */
+.gatewrap { min-height: 100svh; display: flex; align-items: center; justify-content: center; padding: 20px 14px 120px; }
+.gatecard { width: min(92vw, 380px); text-align: center; }
+.gatecard .crest { width: 130px; margin: 4px auto 8px; display: block; }
+.gatecard h1 { font-size: 30px; letter-spacing: 2px; color: #141414; }
+.gatecard .type { font-size: 13px; color: #333; }
+.denied { color: #a32d2d; font-family: "Special Elite", monospace; font-size: 13px; min-height: 1.4em; margin-top: 8px; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }

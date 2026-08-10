@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 70">
+<path d="M10 66 L10 28 C10 12 50 12 50 28 L50 66 Z" fill="#9aa0a6" stroke="#3c4043" stroke-width="4" stroke-linejoin="round"/>
+<rect x="4" y="62" width="52" height="8" rx="2" fill="#70757a" stroke="#3c4043" stroke-width="3"/>
+<text x="30" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#3c4043">RIP</text>
+<path d="M20 48 L40 48 M22 54 L38 54" stroke="#3c4043" stroke-width="2.5"/></svg>

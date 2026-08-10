@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>MEMBERS ONLY</title>
+<link rel="icon" type="image/svg+xml" href="nugget.svg">
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script>
+  if (location.search.indexOf("out") !== -1) sessionStorage.removeItem("nug");
+  if (sessionStorage.getItem("nug") === "1") location.replace("home.html");
+</script>
+<div class="wall" style="padding:0;">
+  <svg class="lights" viewBox="0 0 800 84" preserveAspectRatio="none"><path d="M-10 12 Q 200 62 400 28 T 810 24" fill="none" stroke="#1d1208" stroke-width="3"/><circle cx="45" cy="24" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="135" cy="44" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="225" cy="54" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="315" cy="47" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="405" cy="32" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="495" cy="30" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="585" cy="30" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="675" cy="26" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="765" cy="22" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/></svg>
+  <div class="gatewrap">
+    <div class="paper gatecard r-l" style="margin-bottom:0; padding-bottom:26px;">
+      <span class="staple" style="top:7px; left:26px; transform:rotate(-40deg);"></span>
+      <span class="staple" style="top:7px; right:26px; transform:rotate(38deg);"></span>
+      <div class="pin" style="top:-8px; left:50%;"></div>
+      <img class="crest" src="shark.svg" alt="the shark, working the door">
+      <h1 class="impact">MEMBERS ONLY</h1>
+      <p class="type" style="margin-top:6px;">the shark works the door.<br>it does not attend. it guards.</p>
+      <form onsubmit="return tryPass(event)" style="margin-top:16px; text-align:left;">
+        <label class="type" for="pw" style="font-size:13px;">speak the password:</label>
+        <input id="pw" type="password" autocomplete="off" autofocus>
+        <p class="denied" id="denied"></p>
+        <p style="text-align:center; margin-top:12px;"><button type="submit">ENTER</button></p>
+      </form>
+      <p class="type" id="hint" style="font-size:12px; color:#555; margin-top:14px;"></p>
+    </div>
+  </div>
+</div>
+<script src="data.js"></script>
+<script>
+  document.getElementById("hint").textContent = NUG.hint;
+
+  // Not cryptography. A screen door on a clubhouse. It keeps out
+  // coworkers and search engines, which is the entire mission.
+  var GATE = "d8kstr.mp6tng"; // = nugHash of the current password
+
+  function nugHash(s) {
+    var a = 5381, b = 0;
+    for (var i = 0; i < s.length; i++) {
+      var c = s.codePointAt(i);
+      a = (((a << 5) + a) + c) >>> 0;
+      b = ((b * 65599) + c) >>> 0;
+    }
+    return a.toString(36) + "." + b.toString(36);
+  }
+
+  // To change the password: open the browser console on this page,
+  // run genHash("your new password"), and paste the result into GATE above.
+  window.genHash = function (s) {
+    return 'Set GATE = "' + nugHash(s) + '"';
+  };
+
+  var tries = 0;
+  function tryPass(e) {
+    e.preventDefault();
+    var v = document.getElementById("pw").value.trim().toLowerCase();
+    if (nugHash(v) === GATE) {
+      sessionStorage.setItem("nug", "1");
+      location.replace("home.html");
+    } else {
+      tries++;
+      var lines = [
+        "the shark says no.",
+        "the shark says no, and it remembers.",
+        "ask literally anyone who was there.",
+        "(" + tries + " attempts logged*)  *not really",
+      ];
+      document.getElementById("denied").textContent = lines[Math.min(tries - 1, lines.length - 1)];
+    }
+    return false;
+  }
+</script>
+</body></html>

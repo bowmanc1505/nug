@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>HALL OF RECORDS</title>
+<link rel="icon" type="image/svg+xml" href="nugget.svg">
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>if (sessionStorage.getItem("nug") !== "1") location.replace("index.html");</script>
+</head>
+<body data-pagetitle="HALL OF RECORDS">
+<div class="wall">
+  <svg class="lights" viewBox="0 0 800 84" preserveAspectRatio="none"><path d="M-10 12 Q 200 62 400 28 T 810 24" fill="none" stroke="#1d1208" stroke-width="3"/><circle cx="45" cy="24" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="135" cy="44" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="225" cy="54" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="315" cy="47" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="405" cy="32" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="495" cy="30" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="585" cy="30" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="675" cy="26" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="765" cy="22" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/></svg>
+  <div class="colw">
+    <div class="paper headcard r-l" style="margin-bottom:26px;">
+  <span class="staple" style="top:6px; left:22px; transform:rotate(-40deg);"></span>
+  <span class="staple" style="top:6px; right:22px; transform:rotate(38deg);"></span>
+  <h1 class="impact js-title">SHE NUG ON MY BEERS</h1>
+  <div class="sub type">hall of records &middot; typed the same week, commissioner</div>
+</div>
+    <nav class="strips"><a href="home.html"><i></i>HOME</a><a href="rules.html"><i></i>RULES</a><a class="here" href="records.html"><i></i>RECORDS</a><a href="year1.html"><i></i>YR I</a><a href="year2.html"><i></i>YR II</a><a href="tapes.html"><i></i>TAPES</a><a href="index.html?out=1"><i></i>EXIT</a></nav>
+
+    <div class="paper doc r-l">
+      <span class="staple" style="top:6px; left:24px; transform:rotate(-40deg);"></span>
+      <span class="staple" style="top:6px; right:24px; transform:rotate(38deg);"></span>
+      <h2>HALL OF RECORDS</h2>
+      <p class="small">Entries in <span class="editme">red</span> await the Commissioner's pen &mdash;
+      history has occurred, but nobody has typed it in yet.</p>
+      <div class="scroll"><table class="rec">
+        <thead><tr><th>EVENT</th><th>CHAMPIONS</th><th>TIME</th><th>FIELD</th><th>NOTES</th></tr></thead>
+        <tbody id="rec-rows"></tbody>
+      </table></div>
+    </div>
+
+    <div class="paper doc r-r">
+      <div class="pin" style="top:-8px; left:46%;"></div>
+      <h2>HOUSE RECORDS</h2>
+      <div class="scroll"><table class="rec"><tbody id="house-rows"></tbody></table></div>
+    </div>
+
+    <div style="margin:56px 0 44px;">
+      <figure class="mural">
+        <img src="shark-traced.svg" alt="the shark, vectorized from the year-one archives">
+        <figcaption>THE SHARK &mdash; vectorized from the year-one archives.<br>It watches over the fallen.</figcaption>
+      </figure>
+      <div class="paper doc r-l">
+        <span class="staple" style="top:6px; left:24px; transform:rotate(-40deg);"></span>
+        <h2>THE FALLEN</h2>
+        <p>Here we honor those who flew too close to the nug. Disqualification by
+        regurgitation is not shameful. It is simply <i>final</i>.</p>
+        <p id="fallen-empty" style="display:none;"><b>No souls have yet been claimed.</b>
+        Every competitor in NUG history has kept it down or bowed out with honor.
+        The tray abides. This plaque waits patiently.</p>
+        <div class="tombrow" id="fallen-wall"></div>
+        <p class="small">Names are added by the Commissioner, in ink, without appeal.</p>
+      </div>
+    </div>
+
+    <div class="paper doc r-r">
+      <div class="pin" style="top:-8px; left:46%;"></div>
+      <h2>LINEAGE OF THE COMMISSION</h2>
+      <p class="small">Stewardship of the NUG passes by handshake, apartment lease, or coup.</p>
+      <div class="scroll"><table class="rec"><tbody id="lineage-rows"></tbody></table></div>
+    </div>
+    <p class="footline">est. 2024 &middot; all records final &middot; all appeals denied</p>
+  </div>
+</div>
+<script src="data.js"></script>
+<script src="site.js"></script>
+</body></html>

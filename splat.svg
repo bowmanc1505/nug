@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 130">
+<path d="M38 72 C24 58 40 40 66 44 C80 28 112 26 128 40 C150 30 186 34 198 48 C226 40 258 48 262 62 C286 60 306 70 300 84 C312 92 304 106 284 104 C272 116 240 118 222 110 C200 122 160 118 144 108 C116 118 82 112 72 100 C50 102 30 90 38 72 Z"
+ fill="#d89a28" fill-opacity="0.38" stroke="#4a2c04" stroke-opacity="0.8" stroke-width="2.5"/>
+<path d="M84 66 C100 54 150 52 170 62 C196 56 224 62 230 74 C222 90 188 96 160 92 C130 98 96 90 88 80 C82 76 80 70 84 66 Z" fill="#8a5a10" fill-opacity="0.28"/>
+<path d="M60 58 C86 46 132 44 156 52" fill="none" stroke="#ffe9b8" stroke-opacity="0.24" stroke-width="5" stroke-linecap="round"/>
+<path d="M232 68 C252 63 274 68 286 78" fill="none" stroke="#ffe9b8" stroke-opacity="0.2" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="318" cy="76" rx="12" ry="6" fill="#d89a28" fill-opacity="0.36" stroke="#4a2c04" stroke-opacity="0.75" stroke-width="2"/>
+<ellipse cx="342" cy="90" rx="6" ry="3.6" fill="#d89a28" fill-opacity="0.36" stroke="#4a2c04" stroke-opacity="0.75" stroke-width="1.8"/>
+<ellipse cx="22" cy="92" rx="7" ry="4" fill="#d89a28" fill-opacity="0.36" stroke="#4a2c04" stroke-opacity="0.75" stroke-width="1.8"/>
+<ellipse cx="120" cy="118" rx="9" ry="4.5" fill="#d89a28" fill-opacity="0.34" stroke="#4a2c04" stroke-opacity="0.7" stroke-width="1.8"/>
+<ellipse cx="252" cy="116" rx="5" ry="3" fill="#d89a28" fill-opacity="0.34" stroke="#4a2c04" stroke-opacity="0.7" stroke-width="1.5"/>
+</svg>

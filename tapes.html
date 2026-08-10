@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>THE TAPES</title>
+<link rel="icon" type="image/svg+xml" href="nugget.svg">
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>if (sessionStorage.getItem("nug") !== "1") location.replace("index.html");</script>
+</head>
+<body data-pagetitle="THE TAPES">
+<div class="wall">
+  <svg class="lights" viewBox="0 0 800 84" preserveAspectRatio="none"><path d="M-10 12 Q 200 62 400 28 T 810 24" fill="none" stroke="#1d1208" stroke-width="3"/><circle cx="45" cy="24" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="135" cy="44" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="225" cy="54" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="315" cy="47" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="405" cy="32" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="495" cy="30" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="585" cy="30" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="675" cy="26" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/><circle cx="765" cy="22" r="6.5" fill="#ffd27a" style="filter:drop-shadow(0 0 5px #ffb545)"/></svg>
+  <div class="colw">
+    <div class="paper headcard r-l" style="margin-bottom:26px;">
+  <span class="staple" style="top:6px; left:22px; transform:rotate(-40deg);"></span>
+  <span class="staple" style="top:6px; right:22px; transform:rotate(38deg);"></span>
+  <h1 class="impact js-title">SHE NUG ON MY BEERS</h1>
+  <div class="sub type">the tapes &middot; broadcast, archive, and the wall</div>
+</div>
+    <nav class="strips"><a href="home.html"><i></i>HOME</a><a href="rules.html"><i></i>RULES</a><a href="records.html"><i></i>RECORDS</a><a href="year1.html"><i></i>YR I</a><a href="year2.html"><i></i>YR II</a><a class="here" href="tapes.html"><i></i>TAPES</a><a href="index.html?out=1"><i></i>EXIT</a></nav>
+
+    <div class="tv">
+      <div class="screen" id="screen">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="none" aria-label="off-air color bars">
+          <rect width="400" height="225" fill="#c0c0c0"/><rect x="57" width="57" height="225" fill="#c0c000"/>
+          <rect x="114" width="57" height="225" fill="#00c0c0"/><rect x="171" width="57" height="225" fill="#00c000"/>
+          <rect x="228" width="57" height="225" fill="#c000c0"/><rect x="285" width="57" height="225" fill="#c00000"/>
+          <rect x="342" width="58" height="225" fill="#0000c0"/>
+          <rect y="225" width="400" height="38" fill="#131313"/>
+          <rect x="0" y="225" width="67" height="38" fill="#00214c"/><rect x="333" y="225" width="67" height="38" fill="#32006a"/>
+          <rect y="263" width="400" height="37" fill="#000"/>
+        </svg>
+        <div class="offair"><span class="blink" id="airstate">&#9679; OFF AIR</span></div>
+      </div>
+      <div class="chin">
+        <span class="brand">NUGTRON 3000</span>
+        <span style="display:flex; gap:8px;"><span class="knob"></span><span class="knob"></span></span>
+      </div>
+    </div>
+    <p class="counterline">viewers since the dawn of nug: <b id="counter">0000000</b><br>
+    on competition day, the unlisted stream appears above. couch attendance counts.</p>
+
+    <figure class="vidframe" id="tape" style="max-width:340px; margin:0 auto 48px; transform:rotate(-1.2deg);">
+      <div class="pin" style="top:-8px; left:46%;"></div>
+      <video controls playsinline preload="metadata"></video>
+      <figcaption></figcaption>
+    </figure>
+
+    <div class="paper doc r-r" style="margin-bottom:18px;">
+      <span class="staple" style="top:6px; left:24px; transform:rotate(-40deg);"></span>
+      <h2>SIGN THE WALL</h2>
+      <p class="small">Scrawls live in <i>your</i> browser only, like a diary.
+      We are not paying for a database. Write something anyway.</p>
+      <p style="margin-top:12px;"><input id="gb-name" type="text" placeholder="your name (or alias, coward)"></p>
+      <p style="margin-top:10px;"><textarea id="gb-msg" rows="2" placeholder="testify"></textarea></p>
+      <p style="margin-top:12px;"><button onclick="nugSign()">SIGN IT</button></p>
+    </div>
+    <div class="scrawls" id="scrawls"></div>
+    <p class="footline">est. 2024 &middot; all records final &middot; all appeals denied</p>
+  </div>
+</div>
+<script src="data.js"></script>
+<script src="site.js"></script>
+</body></html>
